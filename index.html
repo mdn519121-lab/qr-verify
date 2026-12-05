@@ -377,8 +377,8 @@ async function drawCert(r) {
   x.lineCap = 'butt';
   x.strokeStyle = DK; x.lineWidth = 3; x.beginPath(); x.moveTo(220, H - 230); x.lineTo(620, H - 230); x.stroke();
   txt(x, org || t('sign'), 420, H - 180, 34, '400', SUB, 'center');
-  drawQr(x, r.id, W - 400, H - 420, 260);
-  txt(x, t('scan_verify'), W - 270, H - 130, 26, '400', SUB, 'center');
+  drawQr(x, r.id, W - 380, H - 380, 220);
+  txt(x, t('scan_verify'), W - 270, H - 120, 26, '400', SUB, 'center');
   return c;
 }
 function needBase() {
